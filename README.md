@@ -15,4 +15,4 @@ This is an academic research prototype and is not meant for clinical use.
 - `4_Code/` - source code, see [4_Code/README.md](4_Code/README.md) to run it
 - `5_Report/` - final report
 
-The code is a copy of [monish8805/carepulse](https://github.com/monish8805/carepulse) at commit 55663d0.
+
